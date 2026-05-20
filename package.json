@@ -1,0 +1,32 @@
+{
+  "name": "blog",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "fetch-posts": "tsx scripts/fetch-posts.ts",
+    "predev": "npm run fetch-posts",
+    "dev": "vite",
+    "prebuild": "npm run fetch-posts",
+    "build": "vue-tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.21.0",
+    "vue": "^3.5.17",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^24.12.3",
+    "@vitejs/plugin-vue": "^6.0.3",
+    "eslint": "^10.3.0",
+    "globals": "^17.6.0",
+    "tsx": "^4.22.3",
+    "typescript": "~6.0.2",
+    "typescript-eslint": "^8.59.2",
+    "vite": "^8.0.12",
+    "vue-tsc": "^3.2.1"
+  }
+}
