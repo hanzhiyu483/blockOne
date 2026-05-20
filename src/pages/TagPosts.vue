@@ -8,12 +8,12 @@ const tag = computed(() => route.params.tag as string)
 const posts = computed(() => getPostsByTag(tag.value))
 
 const cardGradients = [
-  'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
-  'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
-  'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
-  'linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)',
-  'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
-  'linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)',
+  'linear-gradient(135deg, rgba(102,126,234,0.6), rgba(118,75,162,0.6))',
+  'linear-gradient(135deg, rgba(240,147,251,0.6), rgba(245,87,108,0.6))',
+  'linear-gradient(135deg, rgba(79,172,254,0.6), rgba(0,242,254,0.6))',
+  'linear-gradient(135deg, rgba(67,233,123,0.6), rgba(56,249,215,0.6))',
+  'linear-gradient(135deg, rgba(250,112,154,0.6), rgba(254,225,64,0.6))',
+  'linear-gradient(135deg, rgba(161,140,209,0.6), rgba(251,194,235,0.6))',
 ]
 </script>
 
@@ -29,11 +29,18 @@ const cardGradients = [
     <div v-else class="post-list-new">
       <article v-for="(post, index) in posts" :key="post.slug" class="glass-card post-card-new">
         <div class="post-card-image">
+          <img
+            v-if="post.coverImage"
+            :src="post.coverImage"
+            :alt="post.title"
+            class="post-card-image-cover"
+          />
           <div
+            v-else
             class="post-card-image-placeholder"
             :style="{ background: cardGradients[index % cardGradients.length] }"
           >
-            {{ post.title.charAt(0) }}
+            <span class="post-card-letter">{{ post.title.charAt(0) }}</span>
           </div>
         </div>
         <div class="post-card-body">

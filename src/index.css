@@ -14,13 +14,13 @@
   --accent: #60a5fa;
   --accent-hover: #93bbfd;
   --accent-warm: #f59e0b;
-  --sidebar-bg: rgba(0, 0, 0, 0.18);
+  --sidebar-bg: rgba(0, 0, 0, 0.08);
   --sidebar-text: #cbd5e1;
   --sidebar-text-active: #ffffff;
   --sidebar-hover: rgba(255, 255, 255, 0.05);
   --widget-bg: rgba(0, 0, 0, 0.12);
-  --glass-bg: rgba(0, 0, 0, 0.1);
-  --glass-bg-dark: rgba(0, 0, 0, 0.15);
+  --glass-bg: rgba(0, 0, 0, 0.04);
+  --glass-bg-dark: rgba(0, 0, 0, 0.08);
   --glass-border: rgba(255, 255, 255, 0.03);
   --glass-blur: 0px;
   --shadow-sm: 0 1px 3px rgba(0,0,0,0.1);
@@ -100,7 +100,7 @@ a:hover {
   content: '';
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.06);
+  background: rgba(0, 0, 0, 0.02);
   z-index: -1;
   pointer-events: none;
 }
@@ -167,9 +167,13 @@ a:hover {
 .sidebar-name {
   font-size: 22px;
   font-weight: 700;
-  color: #fff;
   margin-bottom: 4px;
-  text-shadow: var(--text-shadow);
+  background: linear-gradient(90deg, #ff0000, #ff8800, #ffff00, #00cc00, #0088ff, #4400cc, #ff00ff);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 3s linear infinite;
 }
 
 .sidebar-bio {
@@ -178,6 +182,38 @@ a:hover {
   line-height: 1.5;
   margin-bottom: 20px;
   text-shadow: 0 1px 3px rgba(0,0,0,0.35);
+}
+
+/* Social Icons */
+.sidebar-socials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.sidebar-socials a {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.06);
+  color: var(--sidebar-text);
+  transition: all 0.25s ease;
+}
+
+.sidebar-socials a:hover {
+  background: rgba(255,255,255,0.14);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+.sidebar-socials svg {
+  width: 18px;
+  height: 18px;
 }
 
 /* Nav */
@@ -370,7 +406,7 @@ a:hover {
 }
 
 .post-card-image {
-  height: 180px;
+  height: 140px;
   overflow: hidden;
   position: relative;
 }
@@ -388,6 +424,7 @@ a:hover {
   height: 100%;
   object-fit: cover;
   display: block;
+  opacity: 0.65;
 }
 
 .post-card-letter {
@@ -488,13 +525,14 @@ a:hover {
   margin: -32px -32px 24px -32px;
   border-radius: var(--radius) var(--radius) 0 0;
   overflow: hidden;
-  max-height: 400px;
+  max-height: 280px;
 }
 
 .post-cover img {
   width: 100%;
   display: block;
   object-fit: cover;
+  opacity: 0.75;
 }
 
 .post-detail-card h1 {
@@ -788,6 +826,11 @@ a:hover {
   to   { opacity: 0; transform: translateY(-10px) scale(0.95); }
 }
 
+@keyframes rainbow {
+  from { background-position: 0% 50%; }
+  to   { background-position: 100% 50%; }
+}
+
 .welcome-avatar {
   width: 120px;
   height: 120px;
@@ -814,10 +857,14 @@ a:hover {
 .welcome-name {
   font-size: 32px;
   font-weight: 700;
-  color: #f1f5f9;
   margin-bottom: 32px;
   letter-spacing: 0.02em;
-  text-shadow: 0 2px 8px rgba(0,0,0,0.4);
+  background: linear-gradient(90deg, #ff0000, #ff8800, #ffff00, #00cc00, #0088ff, #4400cc, #ff00ff);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 3s linear infinite;
 }
 
 .welcome-btn {

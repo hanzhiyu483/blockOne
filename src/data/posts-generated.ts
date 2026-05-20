@@ -11,20 +11,8 @@ const posts: Post[] = [
       "java"
     ],
     "excerpt": "第二篇文章",
-    "content": "<p>java文章技术解析</p>\n<figure><img src=\"/images/2a730fce180a.png\" alt=\"\" loading=\"lazy\" /></figure>",
-    "coverImage": "/images/2a730fce180a.png"
-  },
-  {
-    "slug": "你是？",
-    "title": "123",
-    "date": "2026-05-19",
-    "tags": [
-      "奶龙",
-      "神人"
-    ],
-    "excerpt": "第一个博客",
-    "content": "<p>这是内容，我是奶龙哈哈哈</p>\n<figure><img src=\"/images/7057084327ed.png\" alt=\"\" loading=\"lazy\" /></figure>",
-    "coverImage": "/images/7057084327ed.png"
+    "content": "<p>java文章技术解析</p>\n<figure><img src=\"/images/33d9182b395e.png\" alt=\"\" loading=\"lazy\" /></figure>",
+    "coverImage": "/images/33d9182b395e.png"
   }
 ]
 
