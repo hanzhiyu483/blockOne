@@ -17,6 +17,8 @@ const router = createRouter({
         { path: 'archive', component: () => import('./pages/Archive.vue') },
         { path: 'tags', component: () => import('./pages/Tags.vue') },
         { path: 'tags/:tag', component: () => import('./pages/TagPosts.vue') },
+        { path: 'albums', component: () => import('./pages/Albums.vue') },
+        { path: 'albums/:albumId', component: () => import('./pages/AlbumDetail.vue') },
       ],
     },
   ],

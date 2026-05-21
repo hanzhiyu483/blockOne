@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "fetch-posts": "tsx scripts/fetch-posts.ts",
-    "predev": "npm run fetch-posts",
+    "fetch-albums": "tsx scripts/fetch-albums.ts",
+    "predev": "npm run fetch-posts && npm run fetch-albums",
     "dev": "vite",
-    "prebuild": "npm run fetch-posts",
+    "prebuild": "npm run fetch-posts && npm run fetch-albums",
     "build": "vue-tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview"
