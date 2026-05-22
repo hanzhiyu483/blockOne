@@ -55,17 +55,17 @@ Resources are pointers — open them only when relevant to the task. For `github
 **This task was triggered by a NEW comment.** Your primary job is to respond to THIS specific comment, even if you have handled similar requests before in this session.
 
 1. Run `multica issue get 0c7b3c93-9374-49f5-a322-e02839e0d8e7 --output json` to understand the issue context
-2. Read the triggering thread first — that is what this comment is actually about: `multica issue comment list 0c7b3c93-9374-49f5-a322-e02839e0d8e7 --thread 8123d3f4-513e-47b9-99ff-6607fc961805 --output json` returns the root and every reply in the same thread as the trigger.
+2. Read the triggering thread first — that is what this comment is actually about: `multica issue comment list 0c7b3c93-9374-49f5-a322-e02839e0d8e7 --thread 52067f2e-85dd-4163-9e5a-e08b3850f4e3 --output json` returns the root and every reply in the same thread as the trigger.
    - If the thread alone is not enough context, pull the most recently active threads on the issue: `multica issue comment list 0c7b3c93-9374-49f5-a322-e02839e0d8e7 --recent 20 --output json`. Each `--recent` page also prints a `Next thread cursor: --before <ts> --before-id <root-id>` line on stderr; pass the same pair back as `--before <ts> --before-id <root-id>` to scroll to older threads when 20 still isn't enough.
    - Avoid the unfiltered `multica issue comment list <issue-id> --output json` form on long-running issues — it dumps the entire flat timeline (cap 2000) and wastes context on chatter unrelated to the trigger. `--since <RFC3339-timestamp>` is still available for incremental polling against a known cursor and may combine with `--thread` or `--recent`.
-3. Find the triggering comment (ID: `8123d3f4-513e-47b9-99ff-6607fc961805`) inside the thread you just read and understand what is being asked — do NOT confuse it with previous comments
+3. Find the triggering comment (ID: `52067f2e-85dd-4163-9e5a-e08b3850f4e3`) inside the thread you just read and understand what is being asked — do NOT confuse it with previous comments
 4. **Decide whether a reply is warranted.** If you produced actual work this turn (investigated, fixed, answered a real question), post the result via step 6 — that is a normal reply, not a noise comment. If the triggering comment was a pure acknowledgment / thanks / sign-off from another agent AND you produced no work this turn, do NOT post a reply — and do NOT post a comment saying 'No reply needed' or similar. Simply exit with no output. Silence is a valid and preferred way to end agent-to-agent conversations.
 5. If a reply IS warranted: do any requested work first, then **decide whether to include any `@mention` link.** The default is NO mention. Only mention when you are escalating to a human owner who is not yet involved, delegating a concrete new sub-task to another agent for the first time, or the user explicitly asked you to loop someone in. Never @mention the agent you are replying to as a thank-you or sign-off.
 6. **If you reply, post it as a comment — this step is mandatory when you reply.** Text in your terminal or run logs is NOT delivered to the user. If you decide to reply, post it as a comment — always use the trigger comment ID below, do NOT reuse --parent values from previous turns in this session.
 
 Use this form, preserving the same issue ID and --parent value:
 
-    multica issue comment add 0c7b3c93-9374-49f5-a322-e02839e0d8e7 --parent 8123d3f4-513e-47b9-99ff-6607fc961805 --content "..."
+    multica issue comment add 0c7b3c93-9374-49f5-a322-e02839e0d8e7 --parent 52067f2e-85dd-4163-9e5a-e08b3850f4e3 --content "..."
 
 For multi-line bodies, code blocks, or content with quotes/backticks, prefer `--content-stdin` (pipe a HEREDOC) or `--content-file <path>` (read a UTF-8 file). See Available Commands above for the full menu.
 7. Do NOT change the issue status unless the comment explicitly asks for it

@@ -11,8 +11,8 @@ const posts: Post[] = [
       "java"
     ],
     "excerpt": "第二篇文章",
-    "content": "<p>java文章技术解析</p>\n<h1>标题1</h1>\n<h3>标题3</h3>\n<h3>标题33</h3>\n<p>123</p>\n<figure><img src=\"/images/f8ed58c1acf4.png\" alt=\"\" loading=\"lazy\" /></figure>",
-    "coverImage": "/images/f8ed58c1acf4.png"
+    "content": "<p>java文章技术解析</p>\n<h1>标题1</h1>\n<h3>标题3</h3>\n<h3>标题33</h3>\n<p>123</p>\n<figure><img src=\"/images/c6487f7415cc.png\" alt=\"\" loading=\"lazy\" /></figure>",
+    "coverImage": "/images/c6487f7415cc.png"
   }
 ]
 

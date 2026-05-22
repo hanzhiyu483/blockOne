@@ -21,10 +21,8 @@ const tagCount = computed(() => {
 
 // Typewriter
 const typewriterStrings = [
-  '记录学习，分享心得，见证成长。',
-  '心简单，世界就简单，幸福才会生长。',
-  '生命太短，没有时间留给遗憾。',
-  '每一天都是一个新的开始。',
+  '击碎命运的石板，唤醒自己的王牌',
+  '如果这双手就是我力所能及的一切',
 ]
 const currentText = ref('')
 const currentIndex = ref(0)
@@ -92,7 +90,7 @@ const cardGradients = [
           </div>
           <h2 class="profile-name">诗雨</h2>
           <p class="profile-bio">
-            be what you wanna be
+            路还长
           </p>
           <div class="profile-stats">
             <div class="profile-stat">

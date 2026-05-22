@@ -11,6 +11,8 @@ const navItems = [
   { to: '/blog/archive', label: '归档' },
   { to: '/blog/tags', label: '标签' },
   { to: '/blog/albums', label: '相册' },
+  { to: '/blog/resume', label: '简历' },
+  { to: '/blog/nav', label: '导航' },
   { to: '/blog/about', label: '关于' },
 ]
 
@@ -99,5 +101,8 @@ onUnmounted(() => {
     <div class="content-area">
       <RouterView />
     </div>
+
+    <!-- Footer -->
+    <footer class="blog-footer" />
   </div>
 </template>
