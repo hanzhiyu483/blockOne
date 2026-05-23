@@ -96,7 +96,7 @@ function handleSubmit() {
   border: 1px solid var(--border-color, rgba(128, 128, 128, 0.3));
   border-radius: 8px;
   background: var(--bg-secondary, rgba(255,255,255,0.05));
-  color: var(--text-primary);
+  color: var(--text);
   font-size: 14px;
   outline: none;
   transition: border-color 0.2s;

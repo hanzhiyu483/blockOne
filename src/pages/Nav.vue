@@ -61,6 +61,24 @@
           <polyline points="12 5 19 12 12 19"/>
         </svg>
       </a>
+
+      <!-- JavaGuide -->
+      <a href="https://javaguide.cn/home.html" target="_blank" rel="noopener noreferrer" class="nav-card glass-card">
+        <div class="nav-icon javaguide">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/>
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>
+          </svg>
+        </div>
+        <div class="nav-info">
+          <h3>JavaGuide</h3>
+          <p>Java 面试指南，涵盖基础、并发、JVM 等核心知识</p>
+        </div>
+        <svg class="nav-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="5" y1="12" x2="19" y2="12"/>
+          <polyline points="12 5 19 12 12 19"/>
+        </svg>
+      </a>
     </div>
   </div>
 </template>
@@ -78,7 +96,7 @@
   gap: 18px;
   padding: 22px 24px;
   text-decoration: none;
-  color: var(--text-primary);
+  color: var(--text-h);
   transition: transform 0.2s, box-shadow 0.2s;
   flex: 0 1 360px;
   min-width: 280px;
@@ -118,6 +136,11 @@
   color: #22c55e;
 }
 
+.nav-icon.javaguide {
+  background: rgba(14, 165, 233, 0.15);
+  color: #0ea5e9;
+}
+
 .nav-info {
   flex: 1;
 }
@@ -125,6 +148,7 @@
 .nav-info h3 {
   font-size: 16px;
   margin-bottom: 4px;
+  color: var(--text-h);
   font-family: var(--serif);
 }
 

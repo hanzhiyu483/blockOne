@@ -1179,7 +1179,9 @@ a:hover {
 /* ---- text readability ---- */
 html.night-mode {
   --text: #f8fafc;
-  --text-muted: #d1d5db;
+  --text-muted: #e2e8f0;
+  --sidebar-text: #e2e8f0;
+  --text-h: #ffffff;
 }
 
 html.night-mode .blog-page::before {
@@ -1264,6 +1266,49 @@ html.night-mode .post-meta {
 html.night-mode .topbar-socials a:hover,
 html.night-mode .theme-toggle:hover {
   background: rgba(140, 160, 255, 0.15);
+}
+
+/* ---- text body visibility ---- */
+html.night-mode .page-header p,
+html.night-mode .post-card-body > p,
+html.night-mode .archive-list li time,
+html.night-mode .album-info p,
+html.night-mode .album-count,
+html.night-mode .album-image-caption,
+html.night-mode .post-card-body time,
+html.night-mode .profile-bio,
+html.night-mode .profile-stat-label,
+html.night-mode .nav-info p,
+html.night-mode .search-input::placeholder,
+html.night-mode .post-content figcaption,
+html.night-mode .back-link a,
+html.night-mode .version-badge,
+html.night-mode .about-content p,
+html.night-mode .about-content li,
+html.night-mode .post-content blockquote {
+  color: #e2e8f0;
+}
+
+html.night-mode .toc-link {
+  color: #e2e8f0;
+}
+
+html.night-mode .post-meta {
+  color: #e2e8f0;
+}
+
+html.night-mode .password-gate h2 {
+  color: #f8fafc;
+}
+
+html.night-mode .password-input {
+  color: #f8fafc;
+  border-color: rgba(148, 163, 184, 0.35);
+  background: rgba(148, 163, 184, 0.08);
+}
+
+html.night-mode .password-input:focus {
+  border-color: #a5b4fc;
 }
 
 /* ==============================
