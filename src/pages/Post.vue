@@ -66,6 +66,7 @@ onMounted(() => {
             activeId.value = e.target.id
             break
           }
+          
         }
       },
       { rootMargin: '-80px 0px -60% 0px' }

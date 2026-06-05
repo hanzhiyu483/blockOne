@@ -13,6 +13,7 @@ const navItems = [
   { to: '/blog/albums', label: '相册' },
   { to: '/blog/resume', label: '简历' },
   { to: '/blog/nav', label: '导航' },
+  { to: '/blog/ai', label: 'AI' },
   { to: '/blog/about', label: '关于' },
 ]
 

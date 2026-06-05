@@ -21,6 +21,7 @@ const router = createRouter({
         { path: 'albums/:albumId', component: () => import('./pages/AlbumDetail.vue') },
         { path: 'resume', component: () => import('./pages/Resume.vue') },
         { path: 'nav', component: () => import('./pages/Nav.vue') },
+        { path: 'ai', component: () => import('./pages/AiChat.vue') },
       ],
     },
   ],

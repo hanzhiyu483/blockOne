@@ -5,26 +5,26 @@ const generatedAlbums: Album[] = [
   {
     "id": "367266c8c15680399e9dfe90260d62a6",
     "title": "回忆2",
-    "cover": "/images/6033358dd1e9.png",
+    "cover": "/images/9931c44a1df6.png",
     "images": [
       {
-        "src": "/images/6033358dd1e9.png"
+        "src": "/images/9931c44a1df6.png"
       },
       {
-        "src": "/images/0284da041c11.png"
+        "src": "/images/9fa07361f9c3.png"
       }
     ]
   },
   {
     "id": "367266c8c15680d3bb4fddffd3461658",
     "title": "回忆",
-    "cover": "/images/8f8ecee37575.png",
+    "cover": "/images/355a3e3685b8.png",
     "images": [
       {
-        "src": "/images/8f8ecee37575.png"
+        "src": "/images/355a3e3685b8.png"
       },
       {
-        "src": "/images/86d208b8b225.png"
+        "src": "/images/ec78ba159e6c.png"
       }
     ]
   }
